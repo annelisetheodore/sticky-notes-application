@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <h1>Add a Sticky Note</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Save Note</button>
+    </form>
+
+    <a href="{% url 'note_list' %}">Back to Notes</a>
+
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <h1>{{ note.title }}</h1>
+
+    <p>{{ note.content }}</p>
+
+    <a href="{% url 'edit_note' note.id %}">Edit Note</a>
+
+    <a href="{% url 'delete_note' note.id %}">Delete Note</a>
+
+    <a href="{% url 'note_list' %}">Back to Notes</a>
+
+{% endblock %}
